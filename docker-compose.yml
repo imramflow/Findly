@@ -1,0 +1,77 @@
+version: '3.8'
+
+services:
+  postgres:
+    image: postgres:15-alpine
+    container_name: findly_postgres
+    environment:
+      POSTGRES_USER: findly
+      POSTGRES_PASSWORD: findly
+      POSTGRES_DB: findly_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U findly"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  redis:
+    image: redis:7-alpine
+    container_name: findly_redis
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  flask:
+    build: .
+    container_name: findly_flask
+    command: python -m flask run --host=0.0.0.0
+    environment:
+      FLASK_APP: backend/app.py
+      FLASK_ENV: development
+      DATABASE_URL: postgresql://findly:findly@postgres:5432/findly_db
+      REDIS_URL: redis://redis:6379/0
+      CELERY_BROKER_URL: redis://redis:6379/0
+      CELERY_RESULT_BACKEND: redis://redis:6379/0
+    ports:
+      - "5000:5000"
+    volumes:
+      - .:/app
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    stdin_open: true
+    tty: true
+
+  celery:
+    build: .
+    container_name: findly_celery
+    command: celery -A backend.tasks worker --loglevel=info
+    environment:
+      FLASK_APP: backend/app.py
+      FLASK_ENV: development
+      DATABASE_URL: postgresql://findly:findly@postgres:5432/findly_db
+      REDIS_URL: redis://redis:6379/0
+      CELERY_BROKER_URL: redis://redis:6379/0
+      CELERY_RESULT_BACKEND: redis://redis:6379/0
+    volumes:
+      - .:/app
+    depends_on:
+      - postgres
+      - redis
+      - flask
+
+volumes:
+  postgres_data:
+  redis_data:

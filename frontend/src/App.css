@@ -1,0 +1,25 @@
+.app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  position: relative;
+}
+
+.main-content {
+  flex: 1;
+  padding: 2rem 1rem;
+}
+
+@media (min-width: 768px) {
+  .main-content {
+    padding: 2rem;
+  }
+}
+
+/* RTL language switcher fix */
+.app.rtl .language-switcher {
+  border-left: none;
+  border-right: 1px solid rgba(255, 255, 255, 0.3);
+  padding-left: 0;
+  padding-right: 1rem;
+}

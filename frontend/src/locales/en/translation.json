@@ -1,0 +1,141 @@
+{
+  "common": {
+    "appName": "Findly",
+    "appTitle": "AI-Powered Competitor Analysis Platform",
+    "analyze": "Analyze Competitor",
+    "analyzing": "Analyzing...",
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "success": "Success",
+    "warning": "Warning",
+    "retry": "Retry",
+    "cancel": "Cancel",
+    "back": "Back",
+    "close": "Close",
+    "download": "Download",
+    "share": "Share"
+  },
+  "navigation": {
+    "home": "Home",
+    "analysis": "Analysis",
+    "history": "History",
+    "settings": "Settings",
+    "language": "Language",
+    "about": "About"
+  },
+  "form": {
+    "url": "Website URL",
+    "urlPlaceholder": "https://example.com",
+    "urlRequired": "URL is required",
+    "urlInvalid": "Please enter a valid URL",
+    "language": "Analysis Language",
+    "submit": "Analyze",
+    "includeBacklinks": "Include Backlinks Analysis",
+    "processing": "Processing..."
+  },
+  "results": {
+    "title": "Analysis Results",
+    "noResults": "No results available",
+    "url": "Website URL",
+    "analyzedAt": "Analyzed at",
+    "overallScore": "Overall Score",
+    "progress": "Progress"
+  },
+  "seo": {
+    "title": "SEO Analysis",
+    "pageTitle": "Page Title",
+    "metaDescription": "Meta Description",
+    "keywords": "Keywords",
+    "headings": "Heading Structure",
+    "mobileOptimized": "Mobile Optimization",
+    "score": "SEO Score",
+    "recommendations": "SEO Recommendations",
+    "titleLength": "Title Length",
+    "descriptionLength": "Description Length",
+    "h1Count": "H1 Headings",
+    "h2Count": "H2 Headings",
+    "issues": "Issues Found"
+  },
+  "performance": {
+    "title": "Performance Analysis",
+    "pageSize": "Page Size",
+    "images": "Images",
+    "resources": "Resources",
+    "coreWebVitals": "Core Web Vitals",
+    "lcp": "Largest Contentful Paint (LCP)",
+    "fid": "First Input Delay (FID)",
+    "cls": "Cumulative Layout Shift (CLS)",
+    "score": "Performance Score",
+    "recommendations": "Performance Recommendations",
+    "good": "Good",
+    "needsImprovement": "Needs Improvement",
+    "estimateNote": "Estimated - requires browser testing for exact values"
+  },
+  "technology": {
+    "title": "Technology Detection",
+    "cms": "Content Management System",
+    "frameworks": "JavaScript Frameworks",
+    "libraries": "JavaScript Libraries",
+    "analytics": "Analytics Tools",
+    "cdns": "CDN Services",
+    "servers": "Servers",
+    "hosting": "Hosting Provider",
+    "otherTools": "Other Tools",
+    "detected": "Detected",
+    "notDetected": "Not Detected"
+  },
+  "content": {
+    "title": "Content Analysis",
+    "wordCount": "Word Count",
+    "readability": "Readability",
+    "sentiment": "Sentiment",
+    "uniqueness": "Uniqueness",
+    "topics": "Main Topics",
+    "score": "Content Score",
+    "recommendations": "Content Recommendations",
+    "gradeLevel": "Grade Level",
+    "characters": "Characters",
+    "sentences": "Sentences"
+  },
+  "charts": {
+    "scoreBreakdown": "Score Breakdown",
+    "recommendationsByCategory": "Recommendations by Category",
+    "technologyStack": "Technology Stack"
+  },
+  "report": {
+    "title": "Download Report",
+    "generate": "Generate PDF Report",
+    "generating": "Generating...",
+    "download": "Download PDF",
+    "share": "Share Report",
+    "reportName": "Competitor Analysis Report"
+  },
+  "history": {
+    "title": "Analysis History",
+    "empty": "No analyses yet",
+    "date": "Date",
+    "url": "URL",
+    "score": "Score",
+    "status": "Status",
+    "action": "Action",
+    "delete": "Delete",
+    "view": "View",
+    "confirmDelete": "Are you sure you want to delete this analysis?"
+  },
+  "errors": {
+    "urlRequired": "URL is required",
+    "urlInvalid": "Invalid URL format",
+    "analysisNotFound": "Analysis not found",
+    "failedToAnalyze": "Failed to analyze website",
+    "failedToGenerateReport": "Failed to generate report",
+    "networkError": "Network error - please check your connection",
+    "serverError": "Server error - please try again later"
+  },
+  "status": {
+    "queued": "Queued",
+    "processing": "Processing",
+    "completed": "Completed",
+    "failed": "Failed",
+    "pending": "Pending"
+  }
+}

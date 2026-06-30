@@ -1,0 +1,141 @@
+{
+  "common": {
+    "appName": "Findly",
+    "appTitle": "منصة تحليل المنافسين بالذكاء الاصطناعي",
+    "analyze": "تحليل المنافس",
+    "analyzing": "جاري التحليل...",
+    "loading": "جاري التحميل...",
+    "error": "حدث خطأ",
+    "success": "نجاح",
+    "warning": "تحذير",
+    "retry": "إعادة محاولة",
+    "cancel": "إلغاء",
+    "back": "رجوع",
+    "close": "إغلاق",
+    "download": "تحميل",
+    "share": "مشاركة"
+  },
+  "navigation": {
+    "home": "الرئيسية",
+    "analysis": "التحليل",
+    "history": "السجل",
+    "settings": "الإعدادات",
+    "language": "اللغة",
+    "about": "حول"
+  },
+  "form": {
+    "url": "رابط موقع الويب",
+    "urlPlaceholder": "https://example.com",
+    "urlRequired": "رابط الموقع مطلوب",
+    "urlInvalid": "يرجى إدخال رابط صحيح",
+    "language": "لغة التحليل",
+    "submit": "تحليل",
+    "includeBacklinks": "تضمين تحليل الروابط الخلفية",
+    "processing": "جاري المعالجة..."
+  },
+  "results": {
+    "title": "نتائج التحليل",
+    "noResults": "لا توجد نتائج متاحة",
+    "url": "رابط موقع الويب",
+    "analyzedAt": "تم التحليل في",
+    "overallScore": "الدرجة الإجمالية",
+    "progress": "التقدم"
+  },
+  "seo": {
+    "title": "تحليل SEO",
+    "pageTitle": "عنوان الصفحة",
+    "metaDescription": "وصف Meta",
+    "keywords": "الكلمات المفتاحية",
+    "headings": "هيكل العناوين",
+    "mobileOptimized": "تحسين الجوال",
+    "score": "درجة SEO",
+    "recommendations": "التوصيات الخاصة بـ SEO",
+    "titleLength": "طول العنوان",
+    "descriptionLength": "طول الوصف",
+    "h1Count": "عناوين H1",
+    "h2Count": "عناوين H2",
+    "issues": "المشاكل المكتشفة"
+  },
+  "performance": {
+    "title": "تحليل الأداء",
+    "pageSize": "حجم الصفحة",
+    "images": "الصور",
+    "resources": "الموارد",
+    "coreWebVitals": "Core Web Vitals",
+    "lcp": "أكبر عملية رسم محتوى (LCP)",
+    "fid": "تأخير الإدخال الأول (FID)",
+    "cls": "تغيير التخطيط التراكمي (CLS)",
+    "score": "درجة الأداء",
+    "recommendations": "توصيات الأداء",
+    "good": "جيد",
+    "needsImprovement": "يحتاج إلى تحسين",
+    "estimateNote": "تقدير - يتطلب اختبار المتصفح للحصول على القيم الدقيقة"
+  },
+  "technology": {
+    "title": "كشف التكنولوجيا",
+    "cms": "نظام إدارة المحتوى",
+    "frameworks": "أطر عمل JavaScript",
+    "libraries": "مكتبات JavaScript",
+    "analytics": "أدوات التحليل",
+    "cdns": "خدمات CDN",
+    "servers": "الخوادم",
+    "hosting": "مزود الاستضافة",
+    "otherTools": "أدوات أخرى",
+    "detected": "مكتشف",
+    "notDetected": "لم يتم الكشف عنه"
+  },
+  "content": {
+    "title": "تحليل المحتوى",
+    "wordCount": "عدد الكلمات",
+    "readability": "سهولة القراءة",
+    "sentiment": "المشاعر",
+    "uniqueness": "التفرد",
+    "topics": "الموضوعات الرئيسية",
+    "score": "درجة المحتوى",
+    "recommendations": "توصيات المحتوى",
+    "gradeLevel": "مستوى الصعوبة",
+    "characters": "الأحرف",
+    "sentences": "الجمل"
+  },
+  "charts": {
+    "scoreBreakdown": "توزيع الدرجات",
+    "recommendationsByCategory": "التوصيات حسب الفئة",
+    "technologyStack": "مجموعة التكنولوجيا"
+  },
+  "report": {
+    "title": "تحميل التقرير",
+    "generate": "إنشاء تقرير PDF",
+    "generating": "جاري الإنشاء...",
+    "download": "تحميل PDF",
+    "share": "مشاركة التقرير",
+    "reportName": "تقرير تحليل المنافسين"
+  },
+  "history": {
+    "title": "سجل التحليلات",
+    "empty": "لا توجد تحليلات حتى الآن",
+    "date": "التاريخ",
+    "url": "الرابط",
+    "score": "الدرجة",
+    "status": "الحالة",
+    "action": "الإجراء",
+    "delete": "حذف",
+    "view": "عرض",
+    "confirmDelete": "هل أنت متأكد من حذف هذا التحليل؟"
+  },
+  "errors": {
+    "urlRequired": "رابط الموقع مطلوب",
+    "urlInvalid": "صيغة الرابط غير صحيحة",
+    "analysisNotFound": "التحليل غير موجود",
+    "failedToAnalyze": "فشل تحليل الموقع",
+    "failedToGenerateReport": "فشل إنشاء التقرير",
+    "networkError": "خطأ في الشبكة - يرجى التحقق من الاتصال",
+    "serverError": "خطأ في الخادم - يرجى المحاولة لاحقاً"
+  },
+  "status": {
+    "queued": "قيد الانتظار",
+    "processing": "قيد المعالجة",
+    "completed": "مكتمل",
+    "failed": "فشل",
+    "pending": "معلق"
+  }
+}

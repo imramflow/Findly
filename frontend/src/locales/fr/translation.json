@@ -1,0 +1,141 @@
+{
+  "common": {
+    "appName": "Findly",
+    "appTitle": "Plateforme d'Analyse des Concurrents Alimentée par l'IA",
+    "analyze": "Analyser le Concurrent",
+    "analyzing": "Analyse en cours...",
+    "loading": "Chargement...",
+    "error": "Une erreur s'est produite",
+    "success": "Succès",
+    "warning": "Avertissement",
+    "retry": "Réessayer",
+    "cancel": "Annuler",
+    "back": "Retour",
+    "close": "Fermer",
+    "download": "Télécharger",
+    "share": "Partager"
+  },
+  "navigation": {
+    "home": "Accueil",
+    "analysis": "Analyse",
+    "history": "Historique",
+    "settings": "Paramètres",
+    "language": "Langue",
+    "about": "À propos"
+  },
+  "form": {
+    "url": "URL du Site Web",
+    "urlPlaceholder": "https://exemple.com",
+    "urlRequired": "L'URL est requise",
+    "urlInvalid": "Veuillez entrer une URL valide",
+    "language": "Langue d'Analyse",
+    "submit": "Analyser",
+    "includeBacklinks": "Inclure l'Analyse des Backlinks",
+    "processing": "Traitement..."
+  },
+  "results": {
+    "title": "Résultats de l'Analyse",
+    "noResults": "Aucun résultat disponible",
+    "url": "URL du Site Web",
+    "analyzedAt": "Analysé le",
+    "overallScore": "Score Global",
+    "progress": "Progrès"
+  },
+  "seo": {
+    "title": "Analyse SEO",
+    "pageTitle": "Titre de la Page",
+    "metaDescription": "Meta Description",
+    "keywords": "Mots-clés",
+    "headings": "Structure des Titres",
+    "mobileOptimized": "Optimisation Mobile",
+    "score": "Score SEO",
+    "recommendations": "Recommandations SEO",
+    "titleLength": "Longueur du Titre",
+    "descriptionLength": "Longueur de la Description",
+    "h1Count": "Titres H1",
+    "h2Count": "Titres H2",
+    "issues": "Problèmes Trouvés"
+  },
+  "performance": {
+    "title": "Analyse des Performances",
+    "pageSize": "Taille de la Page",
+    "images": "Images",
+    "resources": "Ressources",
+    "coreWebVitals": "Core Web Vitals",
+    "lcp": "Largest Contentful Paint (LCP)",
+    "fid": "First Input Delay (FID)",
+    "cls": "Cumulative Layout Shift (CLS)",
+    "score": "Score de Performance",
+    "recommendations": "Recommandations de Performance",
+    "good": "Bon",
+    "needsImprovement": "À Améliorer",
+    "estimateNote": "Estimé - nécessite un test de navigateur pour les valeurs exactes"
+  },
+  "technology": {
+    "title": "Détection des Technologies",
+    "cms": "Système de Gestion de Contenu",
+    "frameworks": "Frameworks JavaScript",
+    "libraries": "Bibliothèques JavaScript",
+    "analytics": "Outils d'Analyse",
+    "cdns": "Services CDN",
+    "servers": "Serveurs",
+    "hosting": "Fournisseur d'Hébergement",
+    "otherTools": "Autres Outils",
+    "detected": "Détecté",
+    "notDetected": "Non Détecté"
+  },
+  "content": {
+    "title": "Analyse du Contenu",
+    "wordCount": "Nombre de Mots",
+    "readability": "Lisibilité",
+    "sentiment": "Sentiment",
+    "uniqueness": "Unicité",
+    "topics": "Sujets Principaux",
+    "score": "Score de Contenu",
+    "recommendations": "Recommandations de Contenu",
+    "gradeLevel": "Niveau de Difficulté",
+    "characters": "Caractères",
+    "sentences": "Phrases"
+  },
+  "charts": {
+    "scoreBreakdown": "Répartition des Scores",
+    "recommendationsByCategory": "Recommandations par Catégorie",
+    "technologyStack": "Pile Technologique"
+  },
+  "report": {
+    "title": "Télécharger le Rapport",
+    "generate": "Générer un Rapport PDF",
+    "generating": "Génération en cours...",
+    "download": "Télécharger le PDF",
+    "share": "Partager le Rapport",
+    "reportName": "Rapport d'Analyse des Concurrents"
+  },
+  "history": {
+    "title": "Historique des Analyses",
+    "empty": "Aucune analyse pour le moment",
+    "date": "Date",
+    "url": "URL",
+    "score": "Score",
+    "status": "Statut",
+    "action": "Action",
+    "delete": "Supprimer",
+    "view": "Voir",
+    "confirmDelete": "Êtes-vous sûr de vouloir supprimer cette analyse ?"
+  },
+  "errors": {
+    "urlRequired": "L'URL est requise",
+    "urlInvalid": "Format d'URL invalide",
+    "analysisNotFound": "Analyse non trouvée",
+    "failedToAnalyze": "Impossible d'analyser le site Web",
+    "failedToGenerateReport": "Impossible de générer le rapport",
+    "networkError": "Erreur réseau - veuillez vérifier votre connexion",
+    "serverError": "Erreur serveur - veuillez réessayer plus tard"
+  },
+  "status": {
+    "queued": "En Attente",
+    "processing": "En Traitement",
+    "completed": "Terminée",
+    "failed": "Échouée",
+    "pending": "En Attente"
+  }
+}
